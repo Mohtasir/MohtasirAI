@@ -1,0 +1,7 @@
+streamlit
+opencv-python
+qrcode[pil]
+Pillow
+google-genai
+python-dotenv
+pandas
